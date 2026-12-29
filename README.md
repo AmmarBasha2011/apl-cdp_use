@@ -1,3 +1,5 @@
+Last updated: 2026-11-28
+
 # مكتبة cdp_use للغة APL
 
 كلمات عربية للغة APL تلف cdp_use.
